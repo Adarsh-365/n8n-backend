@@ -43,10 +43,8 @@ def Set_LLM(api,key):
             model="llama-3.3-70b-versatile",
             temperature=0,
             max_tokens=None,
-            reasoning_format="parsed",
             timeout=None,
             max_retries=2,
-            # other params...
         )
     if api == "GOOGLE":
             os.environ['GOOGLE_API_KEY'] = key
